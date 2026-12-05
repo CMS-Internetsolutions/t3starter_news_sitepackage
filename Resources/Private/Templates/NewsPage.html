@@ -1,0 +1,11 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+
+<f:asset.css identifier="t3starter-news-sitepackage-guide" href="EXT:t3starter_news_sitepackage/Resources/Public/Css/NewsPage.css" />
+
+<section id="c{data.uid}" class="frame-{data.frame_class} frame-type-{data.CType} frame-layout-{data.layout} t3starter-news-sitepackage {f:if(condition: data.space_before_class, then: ' frame-space-before-{data.space_before_class}')}{f:if(condition: data.space_after_class, then: ' frame-space-after-{data.space_after_class}')}" {f:if(condition: animationSettings, then: '{animationSettings -> f:format.raw()}')}>
+    <div class="{f:if(condition: '{data.tx_t3starter_container} == 0', then: 'container container-ce g-4', else:'container-fluid container-fluid-max-width g-0')}">
+        <f:render partial="Sitepackage/NewsInstructions" />
+    </div>
+</section>
+
+</html>

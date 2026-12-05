@@ -1,0 +1,23 @@
+{
+    "name": "t3starter/t3starter-news-sitepackage",
+    "type": "typo3-cms-extension",
+    "description": "Sitepackage overrides and customization guide for t3starter_news.",
+    "homepage": "https://www.t3starter.de",
+    "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "T3STARTER",
+            "email": "info@t3starter.de",
+            "role": "Developer",
+            "homepage": "https://www.t3starter.de"
+        }
+    ],
+    "require": {
+        "typo3/cms-core": "^13.4 || ^14.0"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "t3starter_news_sitepackage"
+        }
+    }
+}

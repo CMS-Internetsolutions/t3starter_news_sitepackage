@@ -1,0 +1,40 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+
+<div class="t3starter-news-sitepackage__guide">
+    <p class="t3starter-news-sitepackage__eyebrow">T3Starter News Sitepackage</p>
+    <h2 class="t3starter-news-sitepackage__title">Hinweis zur News-Ausgabe / News output information</h2>
+
+    <div class="t3starter-news-sitepackage__languages">
+        <section class="t3starter-news-sitepackage__language" lang="de" aria-labelledby="t3starter-news-sitepackage-de">
+            <h3 id="t3starter-news-sitepackage-de">Deutsch</h3>
+            <p>Dieses Sitepackage ist aktiv. Es ersetzt die normale News-Ausgabe dieses Inhaltselements durch diesen Hinweis. News-Datensätze werden hier absichtlich nicht ausgegeben.</p>
+            <p>Passen Sie die Ausgabe direkt in den folgenden Dateien dieses Packages an:</p>
+            <dl class="t3starter-news-sitepackage__files">
+                <dt>Fluid-Template</dt>
+                <dd><code>packages/extensions/t3starter_news_sitepackage/Resources/Private/Templates/NewsPage.html</code></dd>
+                <dt>HTML-Partial mit diesem Hinweis</dt>
+                <dd><code>packages/extensions/t3starter_news_sitepackage/Resources/Private/Partials/Sitepackage/NewsInstructions.html</code></dd>
+                <dt>CSS</dt>
+                <dd><code>packages/extensions/t3starter_news_sitepackage/Resources/Public/Css/NewsPage.css</code></dd>
+            </dl>
+            <p>Die Fluid-Pfade dieses Sitepackages haben Priorität 150 und überschreiben damit die Pfade der News-Extension (Priorität 140). Leeren Sie nach Änderungen den TYPO3-Cache.</p>
+        </section>
+
+        <section class="t3starter-news-sitepackage__language" lang="en" aria-labelledby="t3starter-news-sitepackage-en">
+            <h3 id="t3starter-news-sitepackage-en">English</h3>
+            <p>This sitepackage is active. It replaces the regular news output of this content element with this information. News records are intentionally not rendered here.</p>
+            <p>Customize the output directly in these files in this package:</p>
+            <dl class="t3starter-news-sitepackage__files">
+                <dt>Fluid template</dt>
+                <dd><code>packages/extensions/t3starter_news_sitepackage/Resources/Private/Templates/NewsPage.html</code></dd>
+                <dt>HTML partial containing this guide</dt>
+                <dd><code>packages/extensions/t3starter_news_sitepackage/Resources/Private/Partials/Sitepackage/NewsInstructions.html</code></dd>
+                <dt>CSS</dt>
+                <dd><code>packages/extensions/t3starter_news_sitepackage/Resources/Public/Css/NewsPage.css</code></dd>
+            </dl>
+            <p>The sitepackage Fluid paths use priority 150 and therefore override the news extension paths (priority 140). Flush the TYPO3 cache after making changes.</p>
+        </section>
+    </div>
+</div>
+
+</html>
